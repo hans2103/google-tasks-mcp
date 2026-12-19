@@ -2,6 +2,8 @@
 
 Kleine, lokale MCP-server waarmee Claude taken in Google Tasks kan lezen, toevoegen, bijwerken en voltooien. De server draait via stdio op je eigen Mac. Verwijderen kan niet.
 
+> Dit is een persoonlijk project, alleen voor macOS en zonder beloofde ondersteuning. Het is geen product van Google of Anthropic. Je maakt een eigen Google-project aan; je inloggegevens blijven op je Mac en worden alleen met Google gebruikt. De AI-app waarin je de server gebruikt, krijgt de taken te zien die je opvraagt.
+
 ## Functies
 
 | Functie | Wat het doet | Invoer |
@@ -21,7 +23,7 @@ Kleine, lokale MCP-server waarmee Claude taken in Google Tasks kan lezen, toevoe
 
 Nodig: macOS en Node 24 of nieuwer.
 
-1. Voer `npm ci` uit in deze map.
+1. Kloon deze repo naar `~/Development/Sites/google-tasks-mcp` (of pas het pad hieronder aan) en voer daar `npm ci` uit.
 2. Open de [Personal mode-pagina van Google](https://console.cloud.google.com/auth/overview/personal) met het account waar je taken in staan. Alleen dat account kan straks inloggen.
 3. Laat een nieuw project aanmaken en kies **Desktop app** als type.
 4. Accepteer de voorwaarden, klik op **Continue** en daarna op **Download JSON**.
@@ -70,3 +72,7 @@ npm run typecheck
 ```
 
 De tests gebruiken geen Google-account en raken de sleutelhanger niet aan.
+
+## Licentie
+
+[MIT](LICENSE)
